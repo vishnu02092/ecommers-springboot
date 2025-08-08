@@ -1,0 +1,55 @@
+Category,Image,IsActive
+Electronics,default.jpg,true
+Electronics,smartphone.jpg,true
+Electronics,laptop.jpg,true
+Electronics,headphones.jpg,true
+Clothing,fashion.jpg,true
+Clothing,formal.jpg,true
+Clothing,casual.jpg,true
+Clothing,sportswear.jpg,true
+Home Appliances,home_appliances.jpg,true
+Home Appliances,washing_machine.jpg,true
+Home Appliances,refrigerator.jpg,true
+Home Appliances,microwave.jpg,true
+Books,books_image.jpg,false
+Books,fiction.jpg,false
+Books,non_fiction.jpg,false
+Books,children_books.jpg,false
+Toys,toys_image.jpg,true
+Toys,lego.jpg,true
+Toys,remote_car.jpg,true
+Toys,barbie.jpg,true
+Toys,board_games.jpg,true
+Sports,sports_image.jpg,true
+Sports,football.jpg,true
+Sports,cricket_bat.jpg,true
+Sports,basketball.jpg,true
+Sports,tennis_racket.jpg,true
+Furniture,furniture_image.jpg,true
+Furniture,sofa.jpg,true
+Furniture,bed.jpg,true
+Furniture,dining_table.jpg,true
+Furniture,chair.jpg,true
+Beauty & Health,beauty_health.jpg,true
+Beauty & Health,skincare.jpg,true
+Beauty & Health,haircare.jpg,true
+Beauty & Health,makeup.jpg,true
+Beauty & Health,fitness_equipment.jpg,true
+Groceries,groceries_image.jpg,true
+Groceries,fresh_fruits.jpg,true
+Groceries,vegetables.jpg,true
+Groceries,dairy_products.jpg,true
+Groceries,snacks.jpg,true
+Automobiles,automobiles_image.jpg,true
+Automobiles,cars.jpg,true
+Automobiles,bikes.jpg,true
+Automobiles,tyres.jpg,true
+Automobiles,batteries.jpg,true
+Child,toys_image.jpg,true
+Student,school_supplies.jpg,true
+Teacher,teaching_materials.jpg,true
+Pets,pets_image.jpg,true
+Pets,dog_food.jpg,true
+Pets,cat_food.jpg,true
+Pets,bird_cage.jpg,true
+Pets,aquarium.jpg,true
